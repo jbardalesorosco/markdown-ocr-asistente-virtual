@@ -35,3 +35,16 @@ out/
 
 ### VS Code ###
 .vscode/
+
+# Entornos virtuales en cualquier nivel
+**/venv/
+**/.venv/
+**/env/
+
+# Caché de Python y compilados
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Variables de entorno
+**/.env
