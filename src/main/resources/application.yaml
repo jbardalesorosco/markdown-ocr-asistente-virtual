@@ -1,0 +1,13 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: doc-to-markdown-api
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+python-service:
+  url: "http://localhost:8000"
